@@ -59,4 +59,8 @@ Found a bug? [Open an issue](https://github.com/bununxd/Drift-Launcher/issues).
 
 Drift Launcher used to be called Dash Client. If you have Dash Client, it updates to Drift Launcher by itself and your login, worlds and settings stay.
 
+## Credits
+
+[Vanilla Tweaks](https://vanillatweaks.net/) made the dark menus and text shader behind Dark Mode (we made the menus a bit darker) and the low fire in Clear View.
+
 <sub>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Mods and other parts by other people keep their own licenses, see <a href="THIRD_PARTY_NOTICES.md">third-party notices</a>.</sub>

@@ -15,6 +15,7 @@ Everything below keeps its own license and belongs to its authors. Check each li
 | Onest | launcher font | SIL Open Font License 1.1 | https://github.com/simpals/onest |
 | Lucide | a few launcher icons | ISC | https://github.com/lucide-icons/lucide |
 | Phosphor Icons | waypoint icons in the mod | MIT | https://github.com/phosphor-icons/core |
+| Vanilla Tweaks | Dark Mode menus (made a bit darker), Dark Mode text shader, low fire in the mod | [their terms](https://vanillatweaks.net/terms): free, with credit | https://vanillatweaks.net/ |
 | Fabric Loader / Fabric API | mod loader and API | Apache-2.0 | https://github.com/FabricMC |
 | Mod Menu API (stub interfaces only) | optional Mod Menu button | MIT | https://github.com/TerraformersMC/ModMenu |
 

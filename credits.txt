@@ -1,0 +1,2 @@
+Vanilla Tweaks: https://vanillatweaks.net/
+Used in the Drift mod for the Dark Mode menus (made a bit darker), the Dark Mode text shader and the low fire in Clear View.
