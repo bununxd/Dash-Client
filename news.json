@@ -1,13 +1,18 @@
 [
   {
     "tag": "NEW",
-    "title": "Dash is now Drift",
-    "body": "New name and new logo. Your login, worlds, mods and settings are still here."
+    "title": "New waypoints",
+    "body": "Pick from six marker styles and 24 icons, or use a letter. Light beams show the way from far off. Press B to add one, U for the list with search and folders, H to hide them all."
   },
   {
     "tag": "NEW",
-    "title": "Waypoints",
-    "body": "Press B in the game to mark a place. Where you die gets marked by itself. You pick the size of the text and the marker."
+    "title": "Share and import waypoints",
+    "body": "Share a waypoint in chat, bring yours over from Xaero's, and see Overworld waypoints in the Nether."
+  },
+  {
+    "tag": "NEW",
+    "title": "Dash is now Drift",
+    "body": "New name and new logo. Your login, worlds, mods and settings are still here."
   },
   {
     "tag": "NEW",

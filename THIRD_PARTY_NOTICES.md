@@ -14,7 +14,7 @@ Everything below keeps its own license and belongs to its authors. Check each li
 | Monocraft (Idrees Hassan) | launcher font | SIL Open Font License 1.1 (verify in the repo) | https://github.com/IdreesInc/Monocraft |
 | Onest | launcher font | SIL Open Font License 1.1 | https://github.com/simpals/onest |
 | Lucide | a few launcher icons | ISC | https://github.com/lucide-icons/lucide |
-| Poppins | in-game menu font | SIL Open Font License 1.1 | https://github.com/itfoundry/Poppins |
+| Phosphor Icons | waypoint icons in the mod | MIT | https://github.com/phosphor-icons/core |
 | Fabric Loader / Fabric API | mod loader and API | Apache-2.0 | https://github.com/FabricMC |
 | Mod Menu API (stub interfaces only) | optional Mod Menu button | MIT | https://github.com/TerraformersMC/ModMenu |
 
