@@ -1,0 +1,52 @@
+[
+  {
+    "tag": "NEW",
+    "title": "Waypoints",
+    "body": "Press B in the game to mark a place. Where you die gets marked by itself. You pick the size of the text and the marker."
+  },
+  {
+    "tag": "NEW",
+    "title": "Toggle Sneak",
+    "body": "It has its own switch now, next to Toggle Sprint."
+  },
+  {
+    "tag": "FIX",
+    "title": "Dash cape",
+    "body": "Putting it on while the game is open works now, and it stays on."
+  },
+  {
+    "tag": "FIX",
+    "title": "Dark Mode and Clear View",
+    "body": "Both work in Minecraft 26.4 again."
+  },
+  {
+    "tag": "FIX",
+    "title": "Smoother menus",
+    "body": "Scrolling in the Dash menu and the waypoints on your screen no longer jump."
+  },
+  {
+    "tag": "NEW",
+    "title": "Scoreboard, Hitboxes, Saturation",
+    "body": "Three new modules in the Dash menu. The scoreboard can be moved, resized or hidden."
+  },
+  {
+    "tag": "NEW",
+    "title": "Forge and NeoForge",
+    "body": "Pick Fabric, Forge or NeoForge when you make an instance."
+  },
+  {
+    "tag": "NEW",
+    "title": "Share with friends",
+    "body": "Send a friend one line of text and they get the same version and the same mods."
+  },
+  {
+    "tag": "NEW",
+    "title": "Bring your stuff along",
+    "body": "Copy instances over from Prism, MultiMC or CurseForge, with worlds and settings."
+  },
+  {
+    "tag": "NEW",
+    "title": "Same settings everywhere",
+    "body": "Your keys, video settings and Dash HUD are the same in every instance. You can turn it off in Settings."
+  }
+]

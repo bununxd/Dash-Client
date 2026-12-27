@@ -12,6 +12,8 @@ Everything below keeps its own license and belongs to its authors. Check each li
 | Electron | launcher runtime | MIT | https://github.com/electron/electron |
 | electron-updater / electron-builder | updates and installer | MIT | https://github.com/electron-userland/electron-builder |
 | Monocraft (Idrees Hassan) | launcher font | SIL Open Font License 1.1 (verify in the repo) | https://github.com/IdreesInc/Monocraft |
+| Onest | launcher font | SIL Open Font License 1.1 | https://github.com/simpals/onest |
+| Lucide | a few launcher icons | ISC | https://github.com/lucide-icons/lucide |
 | Poppins | in-game menu font | SIL Open Font License 1.1 | https://github.com/itfoundry/Poppins |
 | Fabric Loader / Fabric API | mod loader and API | Apache-2.0 | https://github.com/FabricMC |
 | Mod Menu API (stub interfaces only) | optional Mod Menu button | MIT | https://github.com/TerraformersMC/ModMenu |
@@ -27,4 +29,3 @@ Everything below keeps its own license and belongs to its authors. Check each li
 | Entity Culling | check the mod page | https://modrinth.com/mod/entityculling |
 
 Minecraft game files, libraries and assets are downloaded from Mojang's servers and are not part of this project.
-

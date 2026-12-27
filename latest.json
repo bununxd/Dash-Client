@@ -1,14 +1,3 @@
 {
-  "mods": {
-    "26.3": {
-      "version": "1.1.8",
-      "url": "https://github.com/bununxd/Dash-Client/releases/download/v1.1.8/dash-client-1.1.6+mc26.3.jar",
-      "sha256": "8c4c75018c721a75c4496ec4f61ee91cc738dc602c93a8adc12b6f10ec087ebe"
-    },
-    "26.2": {
-      "version": "1.1.8",
-      "url": "https://github.com/bununxd/Dash-Client/releases/download/v1.1.8/dash-client-1.1.6+mc26.2.jar",
-      "sha256": "a0d02b062d3b0e56e5bda0c92ee66f6b718a31eb285c653cdf720d98475b8f3e"
-    }
-  }
+  "mods": {}
 }
