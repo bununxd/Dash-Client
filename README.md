@@ -1,10 +1,10 @@
-<p align="center"><img src="images/home.jpg" alt="Dash Client home screen" width="100%"></p>
+<p align="center"><img src="images/home.jpg" alt="Drift Launcher home screen" width="100%"></p>
 
-<h1 align="center">Dash Client</h1>
+<h1 align="center">Drift Launcher</h1>
 
 <p align="center">A free Minecraft: Java Edition launcher for Windows, with its own in-game mod.<br>Pick an instance, press Play. That's it.</p>
 
-<p align="center"><a href="https://github.com/bununxd/Dash-Client/releases/latest"><b>Download for Windows</b></a></p>
+<p align="center"><a href="https://github.com/bununxd/Drift-Launcher/releases/latest"><b>Download for Windows</b></a></p>
 
 ## The launcher
 
@@ -26,9 +26,9 @@
 
 ## In the game
 
-<p align="center"><img src="images/mod-menu.jpg" alt="Dash mod menu" width="100%"></p>
+<p align="center"><img src="images/mod-menu.jpg" alt="Drift mod menu" width="100%"></p>
 
-The Dash mod works in Minecraft 26.2, 26.3 and 26.4 on Fabric. Press **Right Shift** to open it.
+The Drift mod works in Minecraft 26.2, 26.3 and 26.4 on Fabric. Press **Right Shift** to open it.
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ Every HUD part can be moved and resized. Fabric instances on these versions also
 
 ## Install
 
-1. Download the `.exe` from the [latest release](https://github.com/bununxd/Dash-Client/releases/latest).
+1. Download the `.exe` from the [latest release](https://github.com/bununxd/Drift-Launcher/releases/latest).
 2. Open it. If Windows says it protected your PC, click **More info** and then **Run anyway**. The installer is not signed yet.
 3. Sign in with the Microsoft account that owns Minecraft and press **Play**.
 
@@ -51,10 +51,12 @@ You need Windows 10 or 11 and your own copy of Minecraft: Java Edition.
 
 ## Good to know
 
-- You sign in on Microsoft's own page in your browser. Dash never sees your password.
+- You sign in on Microsoft's own page in your browser. Drift never sees your password.
 - Your login stays on your PC, encrypted.
 - This page is for downloads. The source code is not public.
 
-Found a bug? [Open an issue](https://github.com/bununxd/Dash-Client/issues).
+Found a bug? [Open an issue](https://github.com/bununxd/Drift-Launcher/issues).
+
+Drift Launcher used to be called Dash Client. If you have Dash Client, it updates to Drift Launcher by itself and your login, worlds and settings stay.
 
 <sub>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Mods and other parts by other people keep their own licenses, see <a href="THIRD_PARTY_NOTICES.md">third-party notices</a>.</sub>

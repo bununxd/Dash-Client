@@ -1,6 +1,6 @@
 # Third-party notices
 
-Dash Client is an independent project. It is not approved by or associated with Mojang or Microsoft.
+Drift Launcher is an independent project. It is not approved by or associated with Mojang or Microsoft.
 "Minecraft" is a trademark of Mojang Synergies AB.
 
 Everything below keeps its own license and belongs to its authors. Check each license before you change this list.

@@ -1,6 +1,11 @@
 [
   {
     "tag": "NEW",
+    "title": "Dash is now Drift",
+    "body": "New name and new logo. Your login, worlds, mods and settings are still here."
+  },
+  {
+    "tag": "NEW",
     "title": "Waypoints",
     "body": "Press B in the game to mark a place. Where you die gets marked by itself. You pick the size of the text and the marker."
   },
@@ -11,7 +16,7 @@
   },
   {
     "tag": "FIX",
-    "title": "Dash cape",
+    "title": "Drift cape",
     "body": "Putting it on while the game is open works now, and it stays on."
   },
   {
@@ -22,12 +27,12 @@
   {
     "tag": "FIX",
     "title": "Smoother menus",
-    "body": "Scrolling in the Dash menu and the waypoints on your screen no longer jump."
+    "body": "Scrolling in the Drift menu and the waypoints on your screen no longer jump."
   },
   {
     "tag": "NEW",
     "title": "Scoreboard, Hitboxes, Saturation",
-    "body": "Three new modules in the Dash menu. The scoreboard can be moved, resized or hidden."
+    "body": "Three new modules in the Drift menu. The scoreboard can be moved, resized or hidden."
   },
   {
     "tag": "NEW",
@@ -47,6 +52,6 @@
   {
     "tag": "NEW",
     "title": "Same settings everywhere",
-    "body": "Your keys, video settings and Dash HUD are the same in every instance. You can turn it off in Settings."
+    "body": "Your keys, video settings and Drift HUD are the same in every instance. You can turn it off in Settings."
   }
 ]
