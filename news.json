@@ -1,6 +1,21 @@
 [
   {
     "tag": "NEW",
+    "title": "Four new capes",
+    "body": "Black hole, Lightning, Magma and Contour, all animated and with matching elytras. The Drift cape is sharper too. Pick one under Skins, Cape. Only you see them."
+  },
+  {
+    "tag": "NEW",
+    "title": "Better Chat",
+    "body": "See the time of every message, repeated messages become one line with x5, scroll back much further, and search with Ctrl + F."
+  },
+  {
+    "tag": "NEW",
+    "title": "Shulker Preview and Food Info",
+    "body": "Point at a shulker box to see what is inside, or at food to see how much it fills you."
+  },
+  {
+    "tag": "NEW",
     "title": "New waypoints",
     "body": "Pick from six marker styles and 24 icons, or use a letter. Light beams show the way from far off. Press B to add one, U for the list with search and folders, H to hide them all."
   },

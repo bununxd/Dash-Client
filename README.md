@@ -21,7 +21,7 @@
 - **Jump straight into a world** without going through the menus.
 - **Share with friends.** Send one line of text and they get the same version and mods.
 - **Bring your instances** from Prism, MultiMC or CurseForge.
-- **Skins and capes** with a 3D preview.
+- **Skins and capes** with a 3D preview, and five moving Drift capes with matching elytras.
 - **Updates itself.**
 
 ## In the game
@@ -34,8 +34,13 @@ The Drift mod works in Minecraft 26.2, 26.3 and 26.4 on Fabric. Press **Right Sh
 |---|---|
 | **HUD** | FPS, CPS, ping, coordinates, server IP, Spotify, compass, potion effects, keystrokes, armor, scoreboard, saturation, custom hotbar, crosshair |
 | **Visual** | Waypoints, hitboxes, enchant glint, Clear View, Dark Mode, Fullbright, block overlay, your own nametag, Discord status |
+| **Chat and items** | Better Chat with times, search and a longer history, Shulker Preview, Food Info |
 | **Camera** | Zoom, Freelook |
 | **Movement** | Toggle Sprint, Toggle Sneak |
+
+<p align="center"><img src="images/capes.jpg" alt="Black hole, Lightning, Magma and Contour capes" width="100%"></p>
+
+The Drift capes and elytras move, and you pick one in the launcher under **Skins**. Only you see them.
 
 Every HUD part can be moved and resized. Fabric instances on these versions also come with Sodium, Lithium, FerriteCore, ImmediatelyFast and Entity Culling for more FPS.
 
